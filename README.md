@@ -2,6 +2,13 @@
 
 **Find open-access full-text PDFs for your Zotero references — in two clicks, with a tidy report of what's still missing.**
 
+<p align="center">
+  <img
+    src="assets/hero-workflow.svg"
+    alt="FullVahti workflow: selected or tagged Zotero references are looked up on Unpaywall and PubMed Central; each item is tagged pdf-found, pdf-missing or check-needed; one report note lists what is missing and why — the list you take to your library. No paywall bypass, PMC OA subset only, license recorded per PDF."
+    width="1200">
+</p>
+
 FullVahti is a [Zotero](https://www.zotero.org) plugin from the [Vahtian](https://vahtian.com) tool family. You select references (or tag them), FullVahti looks each one up on [Unpaywall](https://unpaywall.org) and [PubMed Central](https://pmc.ncbi.nlm.nih.gov), attaches the free, legal PDF when one exists, and labels every item with what happened:
 
 | Tag | Meaning |
