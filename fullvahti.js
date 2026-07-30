@@ -289,6 +289,18 @@ var FullVahti = {
 			this.storeAddedElement(mi);
 		}
 
+		if (toolsMenu && !doc.getElementById("fullvahti-toolsmenu-manuscript")) {
+			let mi = doc.createXULElement("menuitem");
+			mi.id = "fullvahti-toolsmenu-manuscript";
+			mi.setAttribute("label", "FullVahti: Check manuscript citations (opens vahtian.com)");
+			mi.addEventListener("command", () => {
+				try { Zotero.launchURL("https://vahtian.com/zotero-citation-checker/"); }
+				catch (e) { this.log("manuscript checker link: " + e); }
+			});
+			toolsMenu.appendChild(mi);
+			this.storeAddedElement(mi);
+		}
+
 		// Lets the user see (and clear) CiteVahti's write-back history without
 		// touching the HTTP endpoint — the "audited" guarantee, made human-facing.
 		if (toolsMenu && !doc.getElementById("fullvahti-auditmenu")) {
