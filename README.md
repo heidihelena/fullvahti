@@ -1,6 +1,6 @@
 # FullVahti
 
-**Find open-access full-text PDFs for your Zotero references — in two clicks, with a tidy report of what's still missing.**
+**Find open-access full-text PDFs for your Zotero references, check them for retractions, and catch wrong or incomplete citation metadata — in two clicks, with a tidy report of what still needs a human.**
 
 <p align="center">
   <img
