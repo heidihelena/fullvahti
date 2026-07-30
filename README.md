@@ -86,6 +86,12 @@ Zotero records imported from databases often have missing or wrong fields — an
 
 The report note lists every discrepancy side by side (*your value* vs *Crossref's*). **FullVahti is read-only here** — it never edits a field and never auto-"fixes" a mismatch, because a mismatch needs a human: it can mean the wrong paper is attached, and only you should decide. (Comparisons fold accents and formatting, and only flag fields Crossref actually provides, to avoid noise.)
 
+## Check your manuscript's citations
+
+The library side is only half the story: a Word manuscript can hold citations missing from the bibliography, the same paper cited under two different Zotero items (each with its own number), fields flattened to plain text by Track Changes or a Google Docs round trip, and reference-list entries nothing cites anymore. Zotero's duplicate detector cannot see any of this from inside the document.
+
+**Tools → FullVahti: Check manuscript citations** opens the free [Zotero Citation Checker](https://vahtian.com/zotero-citation-checker/): drop your .docx, get a Citation Integrity Report with every finding, its location (down to paragraph, footnote and table) and the exact repair step. The document is read in your browser and never uploaded; add an exported copy of your library (CSL JSON) and it also flags citations whose item no longer exists in your library.
+
 ## Getting paywalled papers through your library
 
 FullVahti only ever downloads open-access copies — it never fetches paywalled PDFs, even on your university network, because automated downloading through institutional credentials can trip publishers' "systematic download" terms and get your *whole institution's* access cut off.
